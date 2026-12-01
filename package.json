@@ -63,7 +63,7 @@
     "mailparser": "^3.9.37"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.9",
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
     "@types/busboy": "^1.5.5",
